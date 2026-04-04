@@ -9,7 +9,7 @@
   <a href="https://github.com/prudhvireddy522">
     <img src="https://img.shields.io/github/followers/prudhvireddy522?label=Follow&style=social" />
   </a>
-  <a href="www.linkedin.com/in/prudhvi-reddy-a50ab6341">
+  <a href="https://www.linkedin.com/in/prudhvi-reddy-a50ab6341/">
     <img src="https://img.shields.io/badge/LinkedIn-Prudhvi%20Reddy-blue?logo=linkedin&style=flat-square" />
   </a>
 </p>
@@ -31,8 +31,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="www.linkedin.com/in/prudhvi-reddy-a50ab6341" target="blank"><img align="center" <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /></a>
-   <a href="mailto:prudhvireddy522@gmail.com" target="_blank">
+  <a href="https://www.linkedin.com/in/prudhvi-reddy-a50ab6341/" target="blank"><img align="center" <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /></a>
+   <a href="mailto:prudhvireddy522@gmail.com" target="_blank"><img align="center"
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
 </p>
