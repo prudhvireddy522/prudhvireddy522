@@ -12,9 +12,6 @@
   <a href="www.linkedin.com/in/prudhvi-reddy-a50ab6341">
     <img src="https://img.shields.io/badge/LinkedIn-Prudhvi%20Reddy-blue?logo=linkedin&style=flat-square" />
   </a>
-    <a href="mailto:prudhvireddy522@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1? message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
 </p>
 
 <br clear="both">
