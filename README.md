@@ -46,7 +46,7 @@
 📌 **Architecture Flow:**  
 Developer → GitHub → CI/CD → Docker → ECR → Kubernetes → Monitoring  
 
-🔗 *(Add your repo link here after pushing project)*
+👉 *Architecture diagram & full implementation coming soon*
 
 ---
 
