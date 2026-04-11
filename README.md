@@ -61,8 +61,11 @@ Developer → GitHub → CI/CD → Docker → ECR → Kubernetes → Monitoring
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prudhvireddy522&show_icons=true&theme=radical&hide_border=true&cache_seconds=1800" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prudhvireddy522&layout=compact&theme=radical&hide_border=true&cache_seconds=1800" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prudhvireddy522&show_icons=true&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=prudhvireddy522&theme=github_dark" />
 </p>
 
 ---
