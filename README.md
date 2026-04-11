@@ -23,34 +23,68 @@
 
 ---
 
-### 👨‍💼 About Me
+## 👨‍💼 About Me
 
 - 💼 DevOps Engineer in Corporate IT  
-- ⚙️ Skilled in **CI/CD, Cloud Infrastructure & Automation**  
-- ☁️ Working with **AWS, Azure, Kubernetes, Terraform**  
-- 📈 Focused on **scalable & reliable deployments**  
-- 🤝 Open to **DevOps collaborations & projects**
+- ⚙️ Specialized in **CI/CD, Cloud Infrastructure & Automation**  
+- ☁️ Hands-on with **AWS, Azure, Kubernetes, Terraform**  
+- 📈 Focused on **high availability, scalability & reliability**  
+- 🎯 Building real-world DevOps architectures  
 
 ---
 
-### 🚀 DevOps Architecture Project (Featured)
+## 🚀 Featured DevOps Architecture Project
 
-#### 🏗️ End-to-End DevOps Pipeline
+### 🏗️ End-to-End CI/CD Pipeline on AWS
 
-- 🔹 Terraform for Infrastructure (AWS)
-- 🔹 CI/CD with GitHub Actions / Jenkins
-- 🔹 Docker for containerization
-- 🔹 Kubernetes (EKS) for orchestration
-- 🔹 Monitoring using Prometheus & Grafana
+- 🔹 Infrastructure as Code using Terraform  
+- 🔹 CI/CD using GitHub Actions / Jenkins  
+- 🔹 Docker image build & push to registry  
+- 🔹 Deployment on Kubernetes (EKS)  
+- 🔹 Monitoring with Prometheus & Grafana  
 
-📌 **Flow:**  
-Developer → GitHub → CI/CD → Docker → Registry → Kubernetes → Monitoring  
+📌 **Architecture Flow:**  
+Developer → GitHub → CI/CD → Docker → ECR → Kubernetes → Monitoring  
 
-👉 *Architecture diagram & full implementation coming soon*
+🔗 *(Add your repo link here after pushing project)*
 
 ---
 
-### 🌐 Connect with Me
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,bash,docker,kubernetes,terraform,jenkins,linux,python,git,mysql,nginx,grafana,java,html" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=prudhvireddy522&show_icons=true&theme=vue&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=prudhvireddy522&layout=compact&theme=vue&hide_border=true" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=prudhvireddy522&theme=dark" />
+</p>
+
+---
+
+## 🧠 DevOps Mindset
+
+- Automate everything ⚙️  
+- Monitor everything 📊  
+- Optimize continuously 🚀  
+- Build scalable systems ☁️  
+
+---
+
+## 🌐 Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/prudhvi-reddy-a50ab6341/" target="_blank">
@@ -63,47 +97,12 @@ Developer → GitHub → CI/CD → Docker → Registry → Kubernetes → Monito
 
 ---
 
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,bash,docker,kubernetes,terraform,jenkins,linux,python,git,mysql,nginx,grafana,java,html" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=prudhvireddy522&show_icons=true&theme=vue&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=prudhvireddy522&layout=compact&theme=vue&hide_border=true" />
-</p>
-
----
-
-### 🔥 GitHub Contribution Streak
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=prudhvireddy522&theme=dark" />
-</p>
-
----
-
-### 🔝 Top Contributed Repo
-
-<p>
-  <img src="https://github-contributor-stats.vercel.app/api?username=prudhvireddy522&limit=5&theme=flat&combine_all_yearly_contributions=true" />
-</p>
-
----
-
-### 💡 DevOps Philosophy
-
-> "Automate everything. Monitor everything. Improve continuously."
-
----
-
-### 🤝 Open to Collaborations
+## 🤝 Open to Collaborations
 
 - 🚀 DevOps Projects  
 - 🎥 YouTube Collaborations  
-- 🌍 Real-world Cloud Implementations  
+- 🌍 Cloud & Automation Solutions  
+
+---
+
+> 💡 "Automate everything. Monitor everything. Improve continuously."
